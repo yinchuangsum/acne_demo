@@ -1,3 +1,5 @@
+
+
 # Acne Classification with Deep Learning
 All packages and dependencies are included in the [requirements.txt](https://github.com/yinchuangsum/acne_demo/blob/master/requirements.txt). 
 
@@ -42,6 +44,8 @@ pip install -r requirements.txt
 ```
 streamlit run main.py
 ```
+
+`main.py` expects the dataset to be at `./data/` and the trained model file `best_resnet` to be available.
 
 ## Results of AI Model
 The AI Model is able to achieve up to 90% accuracy by training with only 250 HD images from each classes. 
